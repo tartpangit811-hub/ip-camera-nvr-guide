@@ -41,8 +41,52 @@
 This diagram shows a basic IP Camera, PoE Switch, Router, and NVR setup.
 
 ![Basic PoE IP Camera System](0d8ae1ae-d7c2-4cae-ab77-8ce1ef9230aa.png)
+## Know Your Equipment
 
-## Required Tools
+### Router
+
+Purpose:
+- Provides internet access
+- Acts as the network gateway
+- Assigns IP addresses through DHCP
+
+Common Ports:
+- WAN Port
+- LAN Ports
+
+### PoE Switch
+
+Purpose:
+- Sends data and power through a single Ethernet cable
+- Connects IP cameras to the network
+
+Common Ports:
+- PoE Ports
+- Uplink Port
+
+### Network Video Recorder (NVR)
+
+Purpose:
+- Records camera footage
+- Provides playback and backup
+- Allows remote viewing
+
+Common Ports:
+- LAN Port
+- HDMI Port
+- VGA Port
+- USB Port
+
+### IP Camera
+
+Purpose:
+- Captures video
+- Sends video over the network
+- Supports motion detection
+
+Common Connections:
+- RJ45 Network Port
+- DC Power Port (non-PoE models)
 ## Required Tools
 
 ### Hand Tools
