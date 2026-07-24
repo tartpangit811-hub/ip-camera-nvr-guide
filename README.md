@@ -1,3 +1,133 @@
+
+
+# IP Camera and NVR Complete Technician Guide
+
+## Table of Contents
+
+1. Introduction
+2. Required Tools
+3. CCTV Fundamentals
+4. Network Basics
+5. RJ45 Standards (T568A/T568B)
+6. PoE Technology
+7. IP Addressing
+8. NVR Configuration
+9. IP Camera Configuration
+10. Camera Activation
+11. Camera Discovery Tools
+12. Adding Cameras to NVR
+13. HDD Installation and Initialization
+14. Recording Configuration
+15. Motion Detection Setup
+16. Remote Viewing Setup
+17. Mobile App Setup
+18. User Management
+19. Backup Procedures
+20. Troubleshooting Guide
+21. Installation Checklist
+22. Preventive Maintenance
+23. Structured Cabling Basics
+24. Fiber Optics Basics
+25. FDAS Basics
+26. FAQ
+
+---
+
+## Required Tools
+
+### Hand Tools
+
+* RJ45 Crimping Tool
+* Wire Stripper
+* Screwdriver Set
+* Punch Down Tool
+* Side Cutter
+
+### Testing Tools
+
+* LAN Tester
+* Multimeter
+* Tone Generator and Probe
+* Network Cable Certifier (optional)
+
+### Installation Materials
+
+* CAT5e/CAT6 Cable
+* RJ45 Connectors
+* Cable Ties
+* PVC Conduit
+* Junction Boxes
+
+---
+
+## CCTV Fundamentals
+
+### Main Components
+
+1. IP Camera
+2. NVR (Network Video Recorder)
+3. Network Switch / PoE Switch
+4. Router
+5. Hard Disk Drive (HDD)
+6. Mobile Viewing Application
+
+### Typical System Layout
+
+Internet
+↓
+Router
+↓
+Switch / PoE Switch
+↓
+NVR
+↓
+IP Cameras
+
+---
+
+## Network Basics
+
+### Example Addressing Plan
+
+Router/Gateway : 192.168.1.1
+
+NVR : 192.168.1.100
+
+Camera 1 : 192.168.1.101
+
+Camera 2 : 192.168.1.102
+
+Subnet Mask : 255.255.255.0
+
+DNS : 8.8.8.8
+
+### Common Errors
+
+* Duplicate IP Address
+* Wrong Gateway
+* Wrong Subnet Mask
+* Faulty Cable Termination
+* Incorrect Camera Password
+
+---
+
+## RJ45 Standard T568B
+
+1. White-Orange
+2. Orange
+3. White-Green
+4. Blue
+5. White-Blue
+6. Green
+7. White-Brown
+8. Brown
+
+### Maximum Recommended UTP Length
+
+100 meters
+
+* 90m Permanent Link
+* 10m Patch Cord Allowance
 # IP Camera and NVR Complete Setup Guide
 
 ## Overview
