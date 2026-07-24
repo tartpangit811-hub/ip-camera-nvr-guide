@@ -32,7 +32,17 @@
 26. FAQ
 
 ---
+---
 
+## Network Diagrams and Topologies
+
+### Basic PoE IP Camera System
+
+This diagram shows a basic IP Camera, PoE Switch, Router, and NVR setup.
+
+![Basic PoE IP Camera System](0d8ae1ae-d7c2-4cae-ab77-8ce1ef9230aa.png)
+
+## Required Tools
 ## Required Tools
 
 ### Hand Tools
