@@ -88,7 +88,67 @@ Common Connections:
 - RJ45 Network Port
 - DC Power Port (non-PoE models)
 ## Required Tools
+## Complete IP Camera Installation Process
 
+### Step 1: Site Survey and Planning
+
+- Determine camera locations
+- Identify blind spots
+- Check cable routes
+
+### Step 2: Install Network Cables
+
+- Use CAT5e or CAT6 cable
+- Follow proper cable management
+- Label both cable ends
+
+### Step 3: Install IP Cameras
+
+- Mount securely
+- Adjust viewing angle
+- Protect outdoor cameras from weather
+
+### Step 4: Install PoE Switch
+
+- Connect power
+- Connect cameras
+- Verify PoE indicators
+
+### Step 5: Install NVR
+
+- Connect to switch
+- Install HDD
+- Connect monitor
+
+### Step 6: Configure IP Addresses
+
+- Check camera IPs
+- Avoid IP conflicts
+- Verify network communication
+
+### Step 7: Add Cameras to NVR
+
+- Search cameras
+- Add devices
+- Verify live view
+
+### Step 8: Configure Recording
+
+- Set recording schedule
+- Enable motion detection
+- Configure storage
+
+### Step 9: Test System
+
+- Live view test
+- Playback test
+- Motion detection test
+
+### Step 10: Final Documentation
+
+- Record IP addresses
+- Record passwords
+- Save network diagram
 ### Hand Tools
 
 * RJ45 Crimping Tool
@@ -345,7 +405,22 @@ Scan the QR code and add the device to the mobile application.
 * Remote Access Working
 * Network Tested
 * Backup Completed
+### Required Tools
 
+- RJ45 Crimping Tool
+- LAN Cable Tester
+- Punch Down Tool
+- Screwdrivers
+- Drill Machine
+- Laptop for Configuration
+- Network Scanner Software
+
+### Safety Reminders
+
+- Turn off power before wiring
+- Use proper PPE when drilling
+- Secure cables properly
+- Follow local electrical codes
 ---
 
 ## Safety Reminder
